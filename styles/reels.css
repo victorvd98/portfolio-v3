@@ -9,7 +9,7 @@
 /* "Peugeot 2008", "Peugeot 5008": one heading per carousel */
 .reels-title {
     font: inherit;
-    font-size: clamp(1.4rem, 3vw, 1.8rem);
+    font-size: clamp(2rem, 4.5vw, 2.8rem);
     font-weight: 400;
     margin: 0 0 1.5rem;
 }
@@ -54,6 +54,36 @@
 .reel.active {
     opacity: 1;
     transform: none;
+}
+
+/* play button on the centred reel while it's paused; reels.js adds it */
+.reel {
+    position: relative;
+}
+
+.reel-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    background: rgba(0, 0, 0, 0.45);
+    color: #fff;
+    font: inherit;
+    font-size: 1.1rem;
+    padding: 0 0 0 0.2rem;   /* optically centres the triangle */
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+.reel.active:not(.playing):not(.missing) .reel-play {
+    opacity: 1;
+    pointer-events: auto;
 }
 
 .reel video {
