@@ -31,7 +31,8 @@ border-bottom: 1px solid var(--ink);
     font-weight: 400;
     display: inline;
     color: var(--ink);
-    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    font-size: clamp(1.4rem, 3vw, 1.8rem);
+    line-height: 1.5;
 }
 
 .name a {
@@ -44,7 +45,8 @@ text-decoration: underline;
 }
 
 .work-archive, .work-name {
-font-size: clamp(1.8rem, 4vw, 2.4rem);
+line-height: 1.5;
+font-size: clamp(1.4rem, 3vw, 1.8rem);
 font-family: 'PPNeueMontreal-Medium', sans-serif;
 font-style: normal;
 font-weight: 400;
@@ -116,9 +118,6 @@ margin-bottom: 0;
 width: 100%;
 }
 
-.name {
-font-size: 1.5rem;
-}
 
 .project-title {
 font-size: 2rem;

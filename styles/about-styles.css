@@ -25,7 +25,7 @@ position: relative;
 .left {
 flex: 1;
 padding: 2rem;
-padding-top: 0.2rem; 
+padding-top: 2rem;     /* same top and left inset as the title on every other page */
 margin: 0;
 padding-inline-end: 2rem;
 display: flex;
@@ -39,7 +39,9 @@ justify-content: flex-start;
     font-weight: 400;
     display: inline;
     color: var(--ink);
-    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    font-size: clamp(1.4rem, 3vw, 1.8rem);
+    line-height: 1.5;
+    margin: 0;
 }
 
 
@@ -58,7 +60,7 @@ padding: 2rem;
 
 .left h1::after {
 content: " — About";
-font-size: clamp(1.8rem, 4vw, 2.4rem);
+font-size: clamp(1.4rem, 3vw, 1.8rem);
 font-family: 'PPNeueMontreal-Medium', sans-serif;
 font-style: normal;
 font-weight: 100;
@@ -68,6 +70,13 @@ font-weight: 100;
 font-size: 1.2rem;
 line-height: 1.8;
 margin-bottom: 1.5rem;
+}
+
+/* side by side: the first line of text shares a baseline with the site title */
+@media (min-width: 769px) {
+.right p:first-child {
+margin-top: calc(clamp(1.4rem, 3vw, 1.8rem) * 1.111 - 1.512rem);
+}
 }
 
 .right p:last-of-type {
@@ -137,13 +146,7 @@ flex: none;              /* stacked: the heading keeps its height, spare space g
 border-bottom: 1px solid var(--ink);
 }
 
-.left h1 {
-font-size: 2rem;
-}
 
-.left h1::after {
-font-size: 2rem;
-}
 
 .right p {
 font-size: 1rem;
