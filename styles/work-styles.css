@@ -134,6 +134,11 @@ color: var(--ink);
 text-decoration: none;
 }
 
+#peugeot:hover {
+color: #0a5bd6;
+text-decoration: underline;
+}
+
 #bpost:hover {
 color: rgb(255, 47, 47);
 text-decoration: underline;
