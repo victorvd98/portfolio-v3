@@ -27,7 +27,7 @@ body {
 /* Neue Montreal has no CJK glyphs; use a matching sans. PingFang has no weight
    between Regular and Medium, so thicken Regular slightly with a hairline stroke */
 .intro-zh {
-    font-family: 'PPNeueMontreal-Medium', 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+    font-family: 'PPNeueMontreal-Medium', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
     font-weight: 400;
     -webkit-text-stroke: 0.3px currentColor;
 }
@@ -163,12 +163,12 @@ a {
     /* Remove underline */
 }
 
-#accenture-song {
+.accenture-song {
     text-decoration: underline;
     text-decoration-skip-ink: none;
 }
 
-#accenture-song:hover {
+.accenture-song:hover {
     color: #966fd6;
 }
 
