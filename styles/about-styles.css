@@ -83,8 +83,12 @@ margin-top: calc(clamp(1.4rem, 3vw, 1.8rem) * 1.111 - 1.512rem);
 margin-bottom: 0;
 }
 
+#work-link:hover {
+color:#ff8a94;
+}
+
 #email:hover {
-color:#836953;
+color:#ff8c42;
 }
 
 #github:hover {
