@@ -25,7 +25,7 @@ position: relative;
 .left {
 flex: 1;
 padding: 2rem;
-padding-top: 2rem;     /* same top and left inset as the title on every other page */
+padding-top: 1.5rem;     /* same top and left inset as the title on every other page */
 margin: 0;
 padding-inline-end: 2rem;
 display: flex;
@@ -62,7 +62,7 @@ font-weight: 400;
 
 .right {
 flex: 1;
-padding: 2rem;
+padding: 1.5rem 2rem 2rem;
 display: flex;
 flex-direction: column;
 justify-content: flex-start; /* changed from space-between */
