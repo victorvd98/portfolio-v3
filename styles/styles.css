@@ -173,6 +173,16 @@ a {
     text-decoration-skip-ink: none;
 }
 
+.name-link:hover {
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+}
+
+.intro-zh .name-link:hover {
+    /* CJK glyphs reach below the baseline, so drop the line clear of them */
+    text-underline-offset: 0.2em;
+}
+
 .accenture-song:hover {
     color: #966fd6;
 }
